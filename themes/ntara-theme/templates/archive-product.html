@@ -1,0 +1,63 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","layout":{"type":"constrained"}} -->
+<main class="wp-block-group">
+
+	<!-- wp:columns {"style":{"spacing":{"blockGap":{"left":"2rem"}}}} -->
+	<div class="wp-block-columns">
+
+		<!-- wp:column {"width":"250px"} -->
+		<div class="wp-block-column" style="flex-basis:250px">
+			<!-- wp:template-part {"slug":"sidebar"} /-->
+		</div>
+		<!-- /wp:column -->
+
+		<!-- wp:column -->
+		<div class="wp-block-column">
+
+			<!-- wp:html -->
+			<div class="sort-filter">
+				<span class="sort-filter__label">SORT BY</span>
+				<div class="sort-filter__select">
+					<select name="sort" aria-label="Sort by">
+						<option value="price-asc" selected>Low-high price</option>
+						<option value="price-desc">High-low price</option>
+						<option value="name-asc">A-Z</option>
+						<option value="name-desc">Z-A</option>
+					</select>
+				</div>
+			</div>
+			<!-- /wp:html -->
+
+			<!-- wp:query {"queryId":1,"query":{"perPage":9,"pages":0,"offset":0,"postType":"product","order":"asc","orderBy":"title","author":"","search":"","exclude":[],"sticky":"","inherit":false}} -->
+			<div class="wp-block-query">
+
+				<!-- wp:post-template {"layout":{"type":"grid","columnCount":3}} -->
+					<!-- wp:ntara/product-card /-->
+				<!-- /wp:post-template -->
+
+				<!-- wp:query-pagination {"layout":{"type":"flex","justifyContent":"center"},"style":{"spacing":{"margin":{"top":"2rem"}}}} -->
+					<!-- wp:query-pagination-previous /-->
+					<!-- wp:query-pagination-numbers /-->
+					<!-- wp:query-pagination-next /-->
+				<!-- /wp:query-pagination -->
+
+				<!-- wp:query-no-results -->
+					<!-- wp:paragraph -->
+					<p>No products found.</p>
+					<!-- /wp:paragraph -->
+				<!-- /wp:query-no-results -->
+
+			</div>
+			<!-- /wp:query -->
+
+		</div>
+		<!-- /wp:column -->
+
+	</div>
+	<!-- /wp:columns -->
+
+</main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

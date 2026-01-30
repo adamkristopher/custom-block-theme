@@ -1,0 +1,265 @@
+/* ==========================================================================
+   Search Component
+   ========================================================================== */
+
+.ntara-search__label {
+	display: block;
+	font-weight: 600;
+	font-size: 0.875rem;
+	color: var(--wp--preset--color--charcoal);
+	margin-bottom: 0.5rem;
+}
+
+.ntara-search__form {
+	display: flex;
+	align-items: stretch;
+	border: 1px solid var(--wp--preset--color--cloud-gray);
+	background: var(--wp--preset--color--white);
+}
+
+.ntara-search__input {
+	flex: 1;
+	border: none;
+	padding: 0.5rem 0.75rem;
+	font-size: 0.875rem;
+	color: var(--wp--preset--color--charcoal);
+	background: transparent;
+	min-width: 0;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.ntara-search__input::placeholder {
+	color: var(--wp--preset--color--steel-gray);
+}
+
+.ntara-search__input:focus {
+	outline: none;
+}
+
+.ntara-search__button {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 0.5rem 0.75rem;
+	border: none;
+	background: transparent;
+	color: var(--wp--preset--color--steel-gray);
+	cursor: pointer;
+	transition: color 0.2s ease;
+}
+
+.ntara-search__button:hover {
+	color: var(--wp--preset--color--ntara-blue);
+}
+
+.ntara-search__button svg {
+	width: 18px;
+	height: 18px;
+}
+
+/* ==========================================================================
+   Header Style
+   ========================================================================== */
+
+.ntara-search--header .ntara-search__form {
+	border: none;
+}
+
+.ntara-search--header .ntara-search__input {
+	border: 1px solid var(--wp--preset--color--cloud-gray);
+	border-right: none;
+	padding: 0.625rem 1rem;
+}
+
+.ntara-search--header .ntara-search__button {
+	background: var(--wp--preset--color--ntara-blue);
+	color: var(--wp--preset--color--white);
+	padding: 0.625rem 1rem;
+}
+
+.ntara-search--header .ntara-search__button:hover {
+	background: var(--wp--preset--color--charcoal);
+	color: var(--wp--preset--color--white);
+}
+
+/* ==========================================================================
+   Sidebar Style
+   ========================================================================== */
+
+.ntara-search--sidebar .ntara-search__form {
+	border: 1px solid var(--wp--preset--color--cloud-gray);
+}
+
+.ntara-search--sidebar .ntara-search__input {
+	padding: 0.5rem 0.75rem;
+}
+
+.ntara-search--sidebar .ntara-search__button {
+	border: none;
+}
+
+/* ==========================================================================
+   WordPress Search Block Override
+   ========================================================================== */
+
+/* Make WP search block look like our component */
+.wp-block-search__inside-wrapper {
+	display: flex;
+	align-items: stretch;
+	border: 1px solid var(--wp--preset--color--cloud-gray) !important;
+	border-radius: 0 !important;
+	background: var(--wp--preset--color--white);
+}
+
+.wp-block-search__input {
+	flex: 1;
+	border: none !important;
+	padding: 0.5rem 0.75rem !important;
+	font-size: 0.875rem !important;
+	color: var(--wp--preset--color--charcoal);
+	background: transparent !important;
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.wp-block-search__input::placeholder {
+	color: var(--wp--preset--color--steel-gray);
+}
+
+.wp-block-search__input:focus {
+	outline: none !important;
+	box-shadow: none !important;
+}
+
+.wp-block-search__button {
+	display: flex !important;
+	align-items: center;
+	justify-content: center;
+	padding: 0.5rem 0.75rem !important;
+	border: none !important;
+	background: transparent !important;
+	color: var(--wp--preset--color--steel-gray) !important;
+	cursor: pointer;
+	margin: 0 !important;
+}
+
+.wp-block-search__button:hover {
+	color: var(--wp--preset--color--ntara-blue) !important;
+	background: transparent !important;
+}
+
+.wp-block-search__button svg {
+	width: 18px;
+	height: 18px;
+}
+
+.wp-block-search__label {
+	display: block;
+	font-weight: 600;
+	font-size: 0.875rem;
+	color: var(--wp--preset--color--charcoal);
+	margin-bottom: 0.5rem;
+}
+
+/* Header search block specific - minimal style: icon + text only */
+.header-search .wp-block-search__inside-wrapper {
+	border: none !important;
+	background: transparent !important;
+	flex-direction: row-reverse !important;
+}
+
+.header-search .wp-block-search__input {
+	border: none !important;
+	background: transparent !important;
+	padding: 0 !important;
+	font-size: 1rem !important;
+	color: var(--wp--preset--color--steel-gray) !important;
+}
+
+.header-search .wp-block-search__button {
+	background: transparent !important;
+	color: var(--wp--preset--color--steel-gray) !important;
+	border: none !important;
+	padding: 0 !important;
+	margin-left: 0.5rem !important;
+}
+
+.header-search .wp-block-search__button:hover {
+	color: var(--wp--preset--color--ntara-blue) !important;
+}
+
+.header-search .wp-block-search__button svg {
+	width: 20px;
+	height: 20px;
+}
+
+/* ==========================================================================
+   Live Search Results Dropdown
+   ========================================================================== */
+
+.header-search .wp-block-search__inside-wrapper {
+	position: relative;
+}
+
+.live-search-results {
+	position: absolute;
+	top: 100%;
+	right: 0;
+	width: 350px;
+	max-height: 400px;
+	overflow-y: auto;
+	background: var(--wp--preset--color--white);
+	border: 1px solid var(--wp--preset--color--cloud-gray);
+	box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+	z-index: 100;
+}
+
+.live-search-item {
+	display: flex;
+	align-items: center;
+	gap: 1rem;
+	padding: 0.75rem 1rem;
+	text-decoration: none;
+	color: var(--wp--preset--color--charcoal);
+	border-bottom: 1px solid var(--wp--preset--color--cloud-gray);
+}
+
+.live-search-item:last-child {
+	border-bottom: none;
+}
+
+.live-search-item:hover {
+	background: var(--wp--preset--color--cloud-gray);
+}
+
+.live-search-item__image {
+	width: 50px;
+	height: 50px;
+	object-fit: contain;
+	border-radius: 50%;
+	border: 1px solid var(--wp--preset--color--cloud-gray);
+}
+
+.live-search-item__content {
+	flex: 1;
+}
+
+.live-search-item__title {
+	display: block;
+	font-size: 0.875rem;
+	font-weight: 500;
+}
+
+.live-search-item__price {
+	display: block;
+	font-size: 0.875rem;
+	color: var(--wp--preset--color--ntara-blue);
+}
+
+.live-search-empty {
+	padding: 1rem;
+	text-align: center;
+	color: var(--wp--preset--color--steel-gray);
+	font-size: 0.875rem;
+}

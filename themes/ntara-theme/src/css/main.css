@@ -1,0 +1,328 @@
+/* ==========================================================================
+   Header Styles
+   ========================================================================== */
+
+.site-header {
+	border-bottom: 1px solid var(--wp--preset--color--cloud-gray);
+}
+
+.site-header + main {
+	margin-bottom: 0 !important;
+}
+
+.site-header + main > .wp-block-columns {
+	margin-bottom: 0 !important;
+}
+
+
+/* Sidebar column border */
+.wp-block-column:has(.sidebar) {
+	border-right: 1px solid var(--wp--preset--color--cloud-gray);
+}
+
+/* Content columns padding */
+.wp-block-columns > .wp-block-column {
+	padding-top: 1rem;
+}
+
+/* Logo link */
+.site-logo-link {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	text-decoration: none;
+}
+
+.site-logo-link .logo-icon {
+	width: 40px;
+	height: 40px;
+}
+
+.site-logo-link .logo-text {
+	height: 30px;
+	width: auto;
+}
+
+/* Header layout adjustments */
+.header-inner.wp-block-group {
+	display: grid !important;
+	grid-template-columns: auto auto 1fr !important;
+	align-items: center !important;
+	column-gap: 2rem !important;
+	width: 100% !important;
+}
+
+.header-inner .header-left {
+	justify-self: start;
+}
+
+.header-inner .desktop-nav {
+	justify-self: start;
+	position: relative;
+	bottom: -4px;
+}
+
+.wp-block-navigation .wp-block-navigation-item {
+	padding-right: 10px;
+}
+
+.header-inner .header-search {
+	justify-self: end;
+	text-align: right;
+}
+
+/* Hamburger button */
+.hamburger {
+	display: none;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 48px;
+	height: 48px;
+	padding: 0;
+	margin-left: -0.5rem;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	gap: 6px;
+}
+
+.hamburger-line {
+	display: block;
+	width: 24px;
+	height: 2px;
+	background-color: var(--wp--preset--color--charcoal);
+	transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(1) {
+	transform: translateY(8px) rotate(45deg);
+}
+
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(2) {
+	opacity: 0;
+}
+
+.hamburger[aria-expanded="true"] .hamburger-line:nth-child(3) {
+	transform: translateY(-8px) rotate(-45deg);
+}
+
+/* Search toggle (mobile) */
+.search-toggle {
+	display: none;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	padding: 0;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	color: var(--wp--preset--color--charcoal);
+}
+
+.search-toggle:hover {
+	color: var(--wp--preset--color--ntara-blue);
+}
+
+/* Mobile search bar */
+.mobile-search-bar {
+	background: var(--wp--preset--color--white);
+	border-bottom: 1px solid var(--wp--preset--color--cloud-gray);
+	padding: 0.75rem 1rem;
+}
+
+.mobile-search-bar form {
+	display: flex;
+	align-items: center;
+	background: var(--wp--preset--color--cloud-gray);
+	border-radius: 9999px;
+	overflow: hidden;
+}
+
+.mobile-search-bar input[type="search"] {
+	flex: 1;
+	padding: 0.5rem 1rem;
+	border: none;
+	background: transparent;
+	font-size: 0.875rem;
+	color: var(--wp--preset--color--charcoal);
+	-webkit-appearance: none;
+	appearance: none;
+}
+
+.mobile-search-bar input[type="search"]::placeholder {
+	color: var(--wp--preset--color--steel-gray);
+}
+
+.mobile-search-bar button {
+	padding: 0.5rem 0.75rem;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	color: var(--wp--preset--color--steel-gray);
+}
+
+.mobile-search-bar button:hover {
+	color: var(--wp--preset--color--ntara-blue);
+}
+
+/* Mobile nav overlay */
+.mobile-nav-overlay {
+	position: fixed;
+	inset: 0;
+	background: rgba(0, 0, 0, 0.5);
+	z-index: 40;
+	opacity: 0;
+	transition: opacity 0.3s ease;
+	pointer-events: none;
+}
+
+.mobile-nav-overlay:not([hidden]) {
+	opacity: 1;
+	pointer-events: auto;
+}
+
+/* Mobile nav slide-out */
+.mobile-nav {
+	position: fixed;
+	top: 0;
+	left: 0;
+	width: 288px;
+	height: 100%;
+	background: var(--wp--preset--color--white);
+	z-index: 50;
+	transform: translateX(-100%);
+	transition: transform 0.3s ease;
+	box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+	overflow-y: auto;
+}
+
+.mobile-nav:not([hidden]) {
+	transform: translateX(0);
+}
+
+.mobile-nav-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 1rem;
+	border-bottom: 1px solid var(--wp--preset--color--cloud-gray);
+}
+
+.mobile-nav-header a {
+	display: flex;
+	align-items: center;
+	gap: 0.5rem;
+	text-decoration: none;
+	color: var(--wp--preset--color--charcoal);
+	font-weight: 600;
+}
+
+.mobile-nav-header img {
+	width: 32px;
+	height: 32px;
+}
+
+.mobile-nav-close {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	width: 48px;
+	height: 48px;
+	padding: 0;
+	background: transparent;
+	border: none;
+	cursor: pointer;
+	color: var(--wp--preset--color--charcoal);
+}
+
+.mobile-nav-close:hover {
+	color: var(--wp--preset--color--ntara-blue);
+}
+
+.mobile-nav-links {
+	padding: 1rem;
+}
+
+.mobile-nav-links a {
+	display: flex;
+	align-items: center;
+	min-height: 48px;
+	padding: 0.75rem 0.5rem;
+	text-decoration: none;
+	color: var(--wp--preset--color--charcoal);
+	font-weight: 500;
+	border-radius: 0.25rem;
+}
+
+.mobile-nav-links a:hover {
+	background: var(--wp--preset--color--cloud-gray);
+}
+
+.mobile-nav-secondary {
+	padding: 0 1rem 1rem;
+	border-top: 1px solid var(--wp--preset--color--cloud-gray);
+	margin-top: 1rem;
+	padding-top: 1rem;
+}
+
+.mobile-nav-secondary a {
+	display: flex;
+	align-items: center;
+	min-height: 48px;
+	padding: 0.75rem 0.5rem;
+	text-decoration: none;
+	color: var(--wp--preset--color--steel-gray);
+	border-radius: 0.25rem;
+}
+
+.mobile-nav-secondary a:hover {
+	background: var(--wp--preset--color--cloud-gray);
+}
+
+/* ==========================================================================
+   Responsive - Mobile
+   ========================================================================== */
+@media (max-width: 767px) {
+	/* Show mobile elements */
+	.hamburger {
+		display: flex;
+	}
+
+	.search-toggle {
+		display: flex;
+	}
+
+	/* Hide desktop elements */
+	.top-bar {
+		display: none;
+	}
+
+	.desktop-nav {
+		display: none !important;
+	}
+
+	.desktop-search {
+		display: none !important;
+	}
+
+	/* Hide text logo on small screens */
+	.site-logo-link .logo-text {
+		display: none;
+	}
+}
+
+@media (min-width: 480px) and (max-width: 767px) {
+	/* Show text logo on larger mobile */
+	.site-logo-link .logo-text {
+		display: block;
+	}
+}
+
+/* ==========================================================================
+   Body scroll lock when mobile nav is open
+   ========================================================================== */
+body.mobile-nav-open {
+	overflow: hidden;
+}

@@ -1,0 +1,127 @@
+<!-- wp:group {"tagName":"header","className":"site-header","layout":{"type":"default"}} -->
+<header class="wp-block-group site-header">
+
+	<!-- Top Bar -->
+	<!-- wp:group {"align":"full","className":"top-bar","backgroundColor":"cloud-gray","textColor":"steel-gray","style":{"spacing":{"padding":{"top":"10px","bottom":"10px"}}},"layout":{"type":"constrained"}} -->
+	<div class="wp-block-group alignfull top-bar has-cloud-gray-background-color has-steel-gray-color has-text-color has-background" style="padding-top:10px;padding-bottom:10px">
+		<!-- wp:group {"layout":{"type":"flex","justifyContent":"right"},"style":{"spacing":{"blockGap":"1.5rem"}}} -->
+		<div class="wp-block-group">
+			<!-- wp:paragraph {"fontSize":"small"} -->
+			<p class="has-small-font-size"><a href="/contact">Contact Us</a></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph {"fontSize":"small"} -->
+			<p class="has-small-font-size"><a href="/directions">Directions</a></p>
+			<!-- /wp:paragraph -->
+
+			<!-- wp:paragraph {"fontSize":"small"} -->
+			<p class="has-small-font-size">217-837-2790</p>
+			<!-- /wp:paragraph -->
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- Main Header -->
+	<!-- wp:group {"align":"full","className":"main-header","backgroundColor":"white","style":{"border":{"bottom":{"color":"var:preset|color|cloud-gray","width":"1px"}},"spacing":{"padding":{"top":"1rem","bottom":"1rem"}}},"layout":{"type":"constrained"}} -->
+	<div class="wp-block-group alignfull main-header has-white-background-color has-background" style="padding-top:1rem;padding-bottom:1rem">
+		<!-- wp:group {"className":"header-inner","layout":{"type":"flex","justifyContent":"space-between","verticalAlignment":"center"}} -->
+		<div class="wp-block-group header-inner">
+
+			<!-- Mobile Hamburger + Logo Group -->
+			<!-- wp:group {"className":"header-left","layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center"},"style":{"spacing":{"blockGap":"0.5rem"}}} -->
+			<div class="wp-block-group header-left">
+				<!-- Hamburger Button (mobile only) -->
+				<!-- wp:html -->
+				<button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-nav">
+					<span class="hamburger-line"></span>
+					<span class="hamburger-line"></span>
+					<span class="hamburger-line"></span>
+				</button>
+				<!-- /wp:html -->
+
+				<!-- Logo -->
+				<!-- wp:html -->
+				<a href="/" class="site-logo-link" aria-label="Ntara Home">
+					<img src="/wp-content/themes/ntara-theme/assets/images/logos/ntara-logo.svg" class="logo-icon" alt="" width="40" height="40">
+					<img src="/wp-content/themes/ntara-theme/assets/images/logos/ntara--text-logo.svg" class="logo-text" alt="Ntara" height="24">
+				</a>
+				<!-- /wp:html -->
+			</div>
+			<!-- /wp:group -->
+
+			<!-- Desktop Nav -->
+			<!-- wp:navigation {"className":"desktop-nav","layout":{"type":"flex","justifyContent":"left"},"style":{"spacing":{"blockGap":"1.5rem"},"typography":{"fontWeight":"500","textTransform":"uppercase","fontSize":"0.8125rem"}}} -->
+				<!-- wp:navigation-link {"label":"Shop","url":"/products","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {"label":"About Us","url":"/about","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {"label":"Stores","url":"/stores","kind":"custom","isTopLevelLink":true} /-->
+				<!-- wp:navigation-link {"label":"Deals","url":"/deals","kind":"custom","isTopLevelLink":true} /-->
+			<!-- /wp:navigation -->
+
+			<!-- Search -->
+			<!-- wp:group {"className":"header-search","layout":{"type":"flex","flexWrap":"nowrap","verticalAlignment":"center","justifyContent":"right"}} -->
+			<div class="wp-block-group header-search">
+				<!-- Desktop Search -->
+				<!-- wp:search {"label":"Search","showLabel":false,"placeholder":"What can we help you find?","buttonText":"Search","buttonUseIcon":true,"className":"desktop-search"} /-->
+
+				<!-- Mobile Search Toggle -->
+				<!-- wp:html -->
+				<button class="search-toggle" aria-label="Open search" aria-expanded="false">
+					<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+				</button>
+				<!-- /wp:html -->
+			</div>
+			<!-- /wp:group -->
+
+		</div>
+		<!-- /wp:group -->
+	</div>
+	<!-- /wp:group -->
+
+	<!-- Mobile Search Bar (expandable) -->
+	<!-- wp:html -->
+	<div class="mobile-search-bar" hidden>
+		<form role="search" method="get" action="/">
+			<input type="search" name="s" placeholder="What can we help you find?" aria-label="Search">
+			<button type="submit" aria-label="Submit search">
+				<svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+			</button>
+		</form>
+	</div>
+	<!-- /wp:html -->
+
+	<!-- Mobile Nav Overlay -->
+	<!-- wp:html -->
+	<div class="mobile-nav-overlay" hidden aria-hidden="true"></div>
+	<!-- /wp:html -->
+
+	<!-- Mobile Nav Slide-out -->
+	<!-- wp:html -->
+	<nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+		<div class="mobile-nav-header">
+			<a href="/" aria-label="Ntara Home">
+				<img src="/wp-content/themes/ntara-theme/assets/images/logos/ntara-logo.svg" alt="" width="32" height="32">
+				<span>Ntara</span>
+			</a>
+			<button class="mobile-nav-close" aria-label="Close menu">
+				<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+			</button>
+		</div>
+
+		<div class="mobile-nav-links">
+			<a href="/products">SHOP</a>
+			<a href="/about">ABOUT US</a>
+			<a href="/stores">STORES</a>
+			<a href="/deals">DEALS</a>
+		</div>
+
+		<div class="mobile-nav-secondary">
+			<a href="/contact">Contact Us</a>
+			<a href="/directions">Directions</a>
+			<a href="tel:217-837-2790">217-837-2790</a>
+		</div>
+	</nav>
+	<!-- /wp:html -->
+
+</header>
+<!-- /wp:group -->

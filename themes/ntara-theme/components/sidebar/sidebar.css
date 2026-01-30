@@ -1,0 +1,49 @@
+/* ==========================================================================
+   Sidebar Component
+   ========================================================================== */
+
+.sidebar {
+	padding-right: 2rem;
+}
+
+/* Sidebar labels */
+.sidebar-label {
+	font-size: 1rem;
+}
+
+/* Sidebar search */
+.sidebar-search .wp-block-search__label {
+	font-weight: 400;
+	font-size: 1rem;
+	color: var(--wp--preset--color--charcoal);
+	margin-bottom: 0.5rem;
+}
+
+.sidebar-search .wp-block-search__inside-wrapper {
+	border: 1px solid var(--wp--preset--color--cloud-gray);
+}
+
+/* ==========================================================================
+   Product Menu Component
+   ========================================================================== */
+
+.product-menu p {
+	margin: 0;
+	padding: 0.25rem 0;
+}
+
+.product-menu a {
+	color: var(--wp--preset--color--ntara-blue);
+	text-decoration: none;
+}
+
+.product-menu a:hover {
+	text-decoration: underline;
+}
+
+/* Active menu item */
+.product-menu a.active,
+.product-menu a[aria-current="page"] {
+	color: var(--wp--preset--color--charcoal);
+	text-decoration: underline;
+}

@@ -1,0 +1,17 @@
+{
+    "name": "ntara/ntara-theme",
+    "description": "A minimal WordPress theme with Gutenberg block support and Tailwind CSS.",
+    "type": "wordpress-theme",
+    "license": "GPL-2.0-or-later",
+    "autoload": {
+        "psr-4": {
+            "Ntara\\Ntara_Theme\\": "classes/"
+        }
+    },
+    "require": {
+        "php": ">=8.0"
+    },
+    "config": {
+        "optimize-autoloader": true
+    }
+}

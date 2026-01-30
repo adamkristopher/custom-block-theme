@@ -1,0 +1,98 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Brown Leather Sneaker",
+  "description": "Classic brown leather sneaker with comfortable cushioned sole. Perfect for casual everyday wear.",
+  "image": [
+    "https://example.com/images/brown-leather-sneaker-1.jpg",
+    "https://example.com/images/brown-leather-sneaker-2.jpg",
+    "https://example.com/images/brown-leather-sneaker-3.jpg"
+  ],
+  "sku": "BLS-001",
+  "mpn": "NTARA-BLS-001",
+  "gtin13": "5901234123457",
+  "brand": {
+    "@type": "Brand",
+    "name": "Ntara"
+  },
+  "manufacturer": {
+    "@type": "Organization",
+    "name": "Ntara Partners, Inc."
+  },
+  "category": "Shoes > Sneakers",
+  "color": "Brown",
+  "material": "Leather",
+  "size": "10",
+  "offers": {
+    "@type": "Offer",
+    "url": "https://example.com/products/brown-leather-sneaker",
+    "priceCurrency": "USD",
+    "price": "29.95",
+    "priceValidUntil": "2026-12-31",
+    "availability": "https://schema.org/InStock",
+    "itemCondition": "https://schema.org/NewCondition",
+    "seller": {
+      "@type": "Organization",
+      "name": "Ntara"
+    },
+    "shippingDetails": {
+      "@type": "OfferShippingDetails",
+      "shippingRate": {
+        "@type": "MonetaryAmount",
+        "value": "5.99",
+        "currency": "USD"
+      },
+      "shippingDestination": {
+        "@type": "DefinedRegion",
+        "addressCountry": "US"
+      },
+      "deliveryTime": {
+        "@type": "ShippingDeliveryTime",
+        "handlingTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 1,
+          "maxValue": 2,
+          "unitCode": "DAY"
+        },
+        "transitTime": {
+          "@type": "QuantitativeValue",
+          "minValue": 3,
+          "maxValue": 7,
+          "unitCode": "DAY"
+        }
+      }
+    },
+    "hasMerchantReturnPolicy": {
+      "@type": "MerchantReturnPolicy",
+      "applicableCountry": "US",
+      "returnPolicyCategory": "https://schema.org/MerchantReturnFiniteReturnWindow",
+      "merchantReturnDays": 30,
+      "returnMethod": "https://schema.org/ReturnByMail",
+      "returnFees": "https://schema.org/FreeReturn"
+    }
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.5",
+    "reviewCount": "24",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "review": [
+    {
+      "@type": "Review",
+      "author": {
+        "@type": "Person",
+        "name": "John D."
+      },
+      "datePublished": "2026-01-15",
+      "reviewRating": {
+        "@type": "Rating",
+        "ratingValue": "5",
+        "bestRating": "5",
+        "worstRating": "1"
+      },
+      "reviewBody": "Extremely comfortable and stylish. Great value for the price!"
+    }
+  ]
+}

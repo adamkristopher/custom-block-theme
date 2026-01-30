@@ -1,0 +1,57 @@
+/* ==========================================================================
+   Sort Filter Component
+   ========================================================================== */
+
+.sort-filter {
+	display: flex;
+	align-items: center;
+	justify-content: flex-end;
+	gap: 1rem;
+	margin-bottom: 1.5rem;
+}
+
+.sort-filter__label {
+	font-size: 0.875rem;
+	font-weight: 600;
+	color: var(--wp--preset--color--charcoal);
+	text-transform: uppercase;
+	margin: 0;
+}
+
+.sort-filter__select {
+	position: relative;
+	min-width: 180px;
+}
+
+.sort-filter__select select {
+	width: 100%;
+	padding: 0.75rem 2.5rem 0.75rem 1rem;
+	font-size: 0.875rem;
+	color: var(--wp--preset--color--ntara-blue);
+	background: var(--wp--preset--color--white);
+	border: 1px solid var(--wp--preset--color--cloud-gray);
+	border-radius: 0;
+	cursor: pointer;
+	appearance: none;
+	-webkit-appearance: none;
+	-moz-appearance: none;
+}
+
+.sort-filter__select select:focus {
+	outline: none;
+	border-color: var(--wp--preset--color--ntara-blue);
+}
+
+.sort-filter__select::after {
+	content: "";
+	position: absolute;
+	right: 1rem;
+	top: 50%;
+	transform: translateY(-50%);
+	width: 0;
+	height: 0;
+	border-left: 5px solid transparent;
+	border-right: 5px solid transparent;
+	border-top: 5px solid var(--wp--preset--color--ntara-blue);
+	pointer-events: none;
+}

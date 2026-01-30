@@ -1,0 +1,45 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "ntara/product-card",
+	"version": "1.0.0",
+	"title": "Product Card",
+	"category": "theme",
+	"icon": "products",
+	"description": "Displays a product card with image, price, title, and link.",
+	"keywords": ["product", "card", "shop", "ecommerce"],
+	"supports": {
+		"html": false,
+		"align": false,
+		"color": {
+			"background": true,
+			"text": true
+		},
+		"spacing": {
+			"margin": true,
+			"padding": true
+		},
+		"typography": {
+			"fontSize": true
+		}
+	},
+	"usesContext": ["postId", "postType"],
+	"attributes": {
+		"showPrice": {
+			"type": "boolean",
+			"default": true
+		},
+		"showButton": {
+			"type": "boolean",
+			"default": true
+		},
+		"buttonText": {
+			"type": "string",
+			"default": "View More Info"
+		}
+	},
+	"textdomain": "ntara-theme",
+	"editorScript": "file:../../build/blocks/product-card/index.js",
+	"render": "file:./render.php",
+	"style": "file:./style.css"
+}

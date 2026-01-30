@@ -1,0 +1,52 @@
+/* ==========================================================================
+   Pagination Component
+   ========================================================================== */
+
+.wp-block-query-pagination {
+	gap: 0.5rem;
+	padding-top: 2rem;
+}
+
+/* Previous/Next links */
+.wp-block-query-pagination-previous,
+.wp-block-query-pagination-next {
+	color: var(--wp--preset--color--steel-gray);
+	text-decoration: none;
+	font-size: 0.875rem;
+}
+
+.wp-block-query-pagination-previous:hover,
+.wp-block-query-pagination-next:hover {
+	color: var(--wp--preset--color--ntara-blue);
+}
+
+/* Page numbers */
+.wp-block-query-pagination-numbers {
+	display: flex;
+	gap: 0.75rem;
+}
+
+.wp-block-query-pagination-numbers .page-numbers {
+	color: var(--wp--preset--color--ntara-blue);
+	text-decoration: none;
+	font-size: 0.875rem;
+	padding: 0.25rem;
+}
+
+.wp-block-query-pagination-numbers .page-numbers:hover {
+	text-decoration: underline;
+}
+
+.wp-block-query-pagination-numbers .page-numbers.current {
+	color: var(--wp--preset--color--charcoal);
+	font-weight: 700;
+}
+
+/* Arrows */
+.wp-block-query-pagination-previous::before {
+	content: "‹ ";
+}
+
+.wp-block-query-pagination-next::after {
+	content: " ›";
+}
