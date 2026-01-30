@@ -1,0 +1,30 @@
+# Environment
+.env
+.env.local
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Dependencies
+node_modules/
+vendor/
+
+# Build artifacts (keep build/ for deployment)
+# themes/ntara-theme/build/
+
+# WordPress
+*.log
+wp-content/uploads/
+wp-content/upgrade/
+wp-content/cache/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Docker volumes
+wordpress_data/
+db_data/
